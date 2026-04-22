@@ -127,7 +127,7 @@ game draws them.
   the key to understanding this binary's hardware accesses.
 - **RK-86 Monitor ROM source.**
   [RK86 ROM Monitor](https://github.com/begoon/rk86-monitor) — the 2 KB BIOS this game
-  calls through ([online](https://rk86.ru/monitor)]).
+  calls through ([online](https://rk86.ru/monitor)).
 - **Online RK-86 emulator.** [rk86.ru](https://rk86.ru/beta) — full
   implementation of the hardware in JavaScript, including tape I/O,
   video, keyboard, and loadable-on-URL support.
